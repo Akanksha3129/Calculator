@@ -1,0 +1,80 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+}
+
+/* Calculator */
+.calculator {
+  padding: 20px;
+  border-radius: 20px;
+  background: #111827;   
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);  
+}
+
+/* Input */
+#inputBox {
+  width: 100%;
+  height: 75px;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  padding: 12px;
+  font-size: 26px;
+  text-align: right;
+  background: #020617;  
+  color: #e5e7eb;        
+  box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+  width: 65px;
+  height: 65px;
+  margin: 8px;                
+  border-radius: 12px;        
+  border: none;
+  font-size: 18px;
+  color: #e5e7eb;
+  background: #1f2937;        
+  cursor: pointer;
+
+  transition: all 0.15s ease;
+}
+
+/* Hover */
+button:hover {
+  background: #374151;       
+}
+
+/* Click */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Operators */
+.operator {
+  color: #22c55e;
+}
+
+/* Equal */
+.equal {
+  background: #f59e0b;       
+  color: white;
+   flex: 1; 
+}
+
+/* AC & DEL */
+button:nth-child(1),
+button:nth-child(2) {
+  color: #ef4444;
+}
+
+#inputBox {
+  letter-spacing: 1px;   
+  font-weight: 500;      
+}
